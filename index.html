@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+
+<html lang="tr">
+
+  <head>
+
+    <meta charset="utf-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" />
+
+    <title>BİLSEM Kids Logic World</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+
+      @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;600;700&display=swap');
+
+      body {
+
+        font-family: 'Fredoka', sans-serif;
+
+        background-color: #fdf2f8; /* pink-50 */
+
+        overscroll-behavior: none;
+
+      }
+
+      /* Custom animations */
+
+      @keyframes float {
+
+        0%, 100% { transform: translateY(0); }
+
+        50% { transform: translateY(-10px); }
+
+      }
+
+      .animate-float {
+
+        animation: float 3s ease-in-out infinite;
+
+      }
+
+      @keyframes popIn {
+
+        0% { transform: scale(0); opacity: 0; }
+
+        80% { transform: scale(1.1); opacity: 1; }
+
+        100% { transform: scale(1); opacity: 1; }
+
+      }
+
+      .pop-in {
+
+        animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+
+      }
+
+      @keyframes shake {
+
+        0%, 100% { transform: translateX(0); }
+
+        25% { transform: translateX(-5px); }
+
+        75% { transform: translateX(5px); }
+
+      }
+
+      .shake {
+
+        animation: shake 0.3s ease-in-out;
+
+      }
+
+      @keyframes party-exit {
+
+        0% { transform: scale(1) rotate(0deg); }
+
+        50% { transform: scale(1.5) rotate(15deg); }
+
+        100% { transform: scale(0) rotate(360deg) translateX(500px); opacity: 0; }
+
+      }
+
+      .party-exit {
+
+        animation: party-exit 1.5s ease-in-out forwards;
+
+      }
+
+    </style>
+
+  <script type="importmap">
+
+{
+
+  "imports": {
+
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+
+    "canvas-confetti": "https://aistudiocdn.com/canvas-confetti@^1.9.4"
+
+  }
+
+}
+
+</script>
+
+</head>
+
+  <body>
+
+    <div id="root"></div>
+
+  </body>
+
+</html>

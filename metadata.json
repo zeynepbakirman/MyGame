@@ -1,0 +1,7 @@
+{
+  "name": "Final Sürüm",
+  "description": "A gamified logic puzzle for children (5-6y) with AI-powered characters and video rewards.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
